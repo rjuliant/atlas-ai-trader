@@ -1,0 +1,11 @@
+# Jangan pernah upload rahasia ini!
+.env
+
+# Abaikan database lokal dan log
+atlas.db
+logs/
+
+# Abaikan file cache bawaan Python & Mac
+__pycache__/
+*.pyc
+.DS_Store
